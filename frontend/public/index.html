@@ -1,0 +1,12 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RuangTugas</title><link rel="stylesheet" href="/style.css">
+<header><div><b><i>✓</i> RuangTugas</b><span id="team">Akses tim</span><button hidden id="out">Keluar</button></div></header>
+<main>
+<section id="login"><small>RUANG KERJA</small><h1>Masuk ke papan tim</h1><p>Gunakan token Tim A atau Tim B untuk membuka tugas kelompok.</p>
+<form id="auth"><input id="key" aria-label="Token tim" type="password" placeholder="Token tim" required><button>Masuk</button></form></section>
+<div hidden id="board">
+<small>RUANG KERJA</small><h1>Papan tim</h1>
+<nav><button data-tab="tasks">Tugas</button><button data-tab="projects">Proyek</button><button data-tab="members">Anggota</button></nav>
+<section><div class="row"><h2 id="head"></h2><span id="count"></span></div><progress max="1" value="0"></progress>
+<form id="entry"><input id="title" aria-label="Nama atau judul" maxlength="120" required><select id="project" aria-label="Proyek"></select><select id="member" aria-label="Penanggung jawab"></select><button id="save">+ Tambah</button><button type="button" hidden id="cancel">Batal</button></form>
+<ul></ul><p id="empty"></p></section></div><p id="error" role="alert"></p></main><script type="module" src="/app.js"></script></html>
