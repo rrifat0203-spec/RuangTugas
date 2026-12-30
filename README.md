@@ -1,6 +1,6 @@
 # RuangTugas • 
 
-Satu web untuk dua tim, dikembangkan dari kode Tugas 13. Gunakan folder hasil ekstraksi terpisah agar versi SQLite lama tetap utuh. Versi ini memakai dictionary Python, tanpa database. Tugas kosong saat awal, proyek dan anggota contoh tersedia. Data bertahan selama proses API hidup, termasuk saat keluar dari papan. Restart API mengembalikan kondisi awal. Jangan jalankan beberapa worker.
+Satu web untuk dua tim. Gunakan folder hasil ekstraksi terpisah agar versi SQLite lama tetap utuh. Versi ini memakai dictionary Python, tanpa database. Tugas kosong saat awal, proyek dan anggota contoh tersedia. Data bertahan selama proses API hidup, termasuk saat keluar dari papan. Restart API mengembalikan kondisi awal. Jangan jalankan beberapa worker.
 
 ## Menjalankan di komputer lokal
 
